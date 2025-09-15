@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductPricecalculator", "ProductPricecalculator\ProductPricecalculator.csproj", "{4053BD25-62BA-4CB8-B606-767328B25E6E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4053BD25-62BA-4CB8-B606-767328B25E6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4053BD25-62BA-4CB8-B606-767328B25E6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4053BD25-62BA-4CB8-B606-767328B25E6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4053BD25-62BA-4CB8-B606-767328B25E6E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D0C76513-3508-400F-923A-244849B4CF08}
+	EndGlobalSection
+EndGlobal
